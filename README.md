@@ -61,4 +61,4 @@ cargo build --release
 ビルド成果物は `target\release\kakusunya.exe` に生成されます。
 
 ## ライセンス
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the LICENSE file for details.
